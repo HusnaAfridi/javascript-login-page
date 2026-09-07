@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Welcome Login</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<main class="page-shell">
+		<section class="login-card" id="login-card" aria-labelledby="page-title">
+			<div class="badge">WELCOME</div>
+			<h1 id="page-title">Sign in to continue</h1>
+			<p class="intro">Enter your name to unlock a special message.</p>
+
+			<form id="login-form">
+				<label for="first-name">First name</label>
+				<input id="first-name" name="firstName" type="text" autocomplete="given-name" placeholder="First name" required>
+
+				<label for="last-name">Last name</label>
+				<input id="last-name" name="lastName" type="text" autocomplete="family-name" placeholder="Last name" required>
+
+				<p class="error-message" id="error-message" role="alert" aria-live="polite"></p>
+				<button type="submit">Login <span aria-hidden="true">&#8594;</span></button>
+			</form>
+		</section>
+
+		<section class="welcome-screen" id="welcome-screen" aria-labelledby="welcome-title" hidden>
+			<p class="wave" aria-hidden="true">&#128075;</p>
+			<p class="eyebrow">YOU ARE IN</p>
+			<h1 id="welcome-title">HELLO <span>MR ZEE</span></h1>
+			<p class="welcome-copy">It is wonderful to see you here.</p>
+			<button class="back-button" id="back-button" type="button">Back to login</button>
+		</section>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+:root {
+	font-family: Georgia, "Times New Roman", serif;
+	color: #14213d;
+	background: #f7f3ea;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	min-width: 320px;
+	min-height: 100vh;
+	margin: 0;
+	background:
+		radial-gradient(circle at 12% 18%, rgba(247, 185, 85, 0.34), transparent 27%),
+		radial-gradient(circle at 88% 82%, rgba(55, 183, 168, 0.28), transparent 30%),
+		#f7f3ea;
+}
+
+button,
+input {
+	font: inherit;
+}
+
+.page-shell {
+	display: grid;
+	place-items: center;
+	min-height: 100vh;
+	padding: 32px 20px;
+}
+
+.login-card,
+.welcome-screen {
+	width: min(100%, 470px);
+	padding: clamp(32px, 7vw, 62px);
+	border: 1px solid rgba(20, 33, 61, 0.14);
+	border-radius: 8px;
+	background: rgba(255, 255, 255, 0.82);
+	box-shadow: 16px 18px 0 rgba(20, 33, 61, 0.08);
+	animation: rise-in 650ms ease-out both;
+}
+
+.badge,
+.eyebrow {
+	width: fit-content;
+	margin: 0 0 20px;
+	color: #e4572e;
+	font-family: Arial, sans-serif;
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.16em;
+}
+
+h1 {
+	max-width: 360px;
+	margin: 0;
+	font-size: clamp(2.25rem, 8vw, 4rem);
+	line-height: 0.98;
+}
+
+.intro,
+.welcome-copy {
+	margin: 20px 0 34px;
+	color: #526078;
+	font-family: Arial, sans-serif;
+	line-height: 1.6;
+}
+
+form {
+	display: grid;
+	gap: 10px;
+}
+
+label {
+	margin-top: 8px;
+	font-family: Arial, sans-serif;
+	font-size: 0.85rem;
+	font-weight: 700;
+}
+
+input {
+	width: 100%;
+	padding: 14px 15px;
+	border: 1px solid #b9c2ce;
+	border-radius: 4px;
+	color: #14213d;
+	background: #fff;
+	outline: none;
+}
+
+input:focus {
+	border-color: #e4572e;
+	box-shadow: 0 0 0 3px rgba(228, 87, 46, 0.16);
+}
+
+button {
+	margin-top: 14px;
+	padding: 14px 18px;
+	border: 0;
+	border-radius: 4px;
+	color: #fff;
+	background: #14213d;
+	cursor: pointer;
+	font-family: Arial, sans-serif;
+	font-weight: 700;
+	transition: transform 180ms ease, background 180ms ease;
+}
+
+button:hover {
+	background: #e4572e;
+	transform: translateY(-2px);
+}
+
+.error-message {
+	min-height: 1.2em;
+	margin: 7px 0 0;
+	color: #b42318;
+	font-family: Arial, sans-serif;
+	font-size: 0.85rem;
+}
+
+.welcome-screen {
+	text-align: center;
+}
+
+.wave {
+	margin: 0 0 18px;
+	font-size: 3.5rem;
+	animation: wave 1.6s ease-in-out infinite;
+}
+
+.welcome-screen .eyebrow {
+	margin-right: auto;
+	margin-left: auto;
+	color: #249f8f;
+}
+
+.welcome-screen h1 {
+	max-width: none;
+	color: #e4572e;
+	font-size: clamp(2.3rem, 9vw, 4.8rem);
+	line-height: 0.95;
+}
+
+.welcome-screen h1 span {
+	display: block;
+	color: #249f8f;
+}
+
+.back-button {
+	margin-top: 0;
+	color: #14213d;
+	background: #f6c85f;
+}
+
+[hidden] {
+	display: none;
+}
+
+@keyframes rise-in {
+	from { opacity: 0; transform: translateY(18px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes wave {
+	0%, 100% { transform: rotate(0deg); }
+	30% { transform: rotate(14deg); }
+	60% { transform: rotate(-8deg); }
+}
+
+@media (max-width: 420px) {
+	.page-shell { padding: 18px 14px; }
+	.login-card, .welcome-screen { padding: 30px 24px; }
+}
